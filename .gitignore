@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+env/
+
+# Data files (large raw CSVs — do not push)
+data/raw/application_train.csv
+data/raw/application_test.csv
+data/raw/HomeCredit_columns_description.csv
+
+# Processed data
+data/processed/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model artifacts (binary, can be large)
+models/*.pkl
+
+# MLflow runs
+mlruns/
+
+# IDE / OS
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+
+# Logs
+*.log

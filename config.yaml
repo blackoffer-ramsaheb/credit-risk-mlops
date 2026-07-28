@@ -1,0 +1,30 @@
+data:
+  raw_train_path: "data/raw/application_train.csv"
+  raw_test_path: "data/raw/application_test.csv"
+  processed_dir: "data/processed"
+  reference_path: "data/processed/reference.csv"
+  current_path: "data/processed/current.csv"
+
+preprocessing:
+  target: "TARGET"
+  id_col: "SK_ID_CURR"
+  missing_threshold: 0.65
+  test_size: 0.2
+  random_state: 42
+
+models:
+  save_dir: "models"
+  preprocessor_path: "models/preprocessor.pkl"
+  best_model_path: "models/best_model.pkl"
+
+mlflow:
+  experiment_name: "Credit_Risk_MLOps"
+  tracking_uri: "mlruns"
+
+drift:
+  report_dir: "reports"
+  report_file: "reports/data_drift_report.html"
+
+api:
+  host: "0.0.0.0"
+  port: 8000

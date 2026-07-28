@@ -1,0 +1,472 @@
+{
+    "total_features": 93,
+    "drifted_features": 21,
+    "drift_share": 0.22580645161290322,
+    "details": {
+        "CNT_CHILDREN": {
+            "ks_statistic": 0.0151,
+            "p_value": 0.4314426483596791,
+            "drift_detected": false
+        },
+        "AMT_INCOME_TOTAL": {
+            "ks_statistic": 0.066,
+            "p_value": 4.722442311319964e-13,
+            "drift_detected": true
+        },
+        "AMT_CREDIT": {
+            "ks_statistic": 0.1205,
+            "p_value": 1.3993440738084772e-42,
+            "drift_detected": true
+        },
+        "AMT_ANNUITY": {
+            "ks_statistic": 0.05771163468157903,
+            "p_value": 4.312314234140022e-10,
+            "drift_detected": true
+        },
+        "AMT_GOODS_PRICE": {
+            "ks_statistic": 0.11911918301962354,
+            "p_value": 1.234103673058022e-41,
+            "drift_detected": true
+        },
+        "REGION_POPULATION_RELATIVE": {
+            "ks_statistic": 0.0154,
+            "p_value": 0.40659399758410014,
+            "drift_detected": false
+        },
+        "DAYS_BIRTH": {
+            "ks_statistic": 0.0269,
+            "p_value": 0.01596838429691381,
+            "drift_detected": true
+        },
+        "DAYS_EMPLOYED": {
+            "ks_statistic": 0.03807634600180861,
+            "p_value": 0.0007283502761067538,
+            "drift_detected": true
+        },
+        "DAYS_REGISTRATION": {
+            "ks_statistic": 0.0113,
+            "p_value": 0.7868187473147115,
+            "drift_detected": false
+        },
+        "DAYS_ID_PUBLISH": {
+            "ks_statistic": 0.067,
+            "p_value": 1.9428254400427795e-13,
+            "drift_detected": true
+        },
+        "FLAG_MOBIL": {
+            "ks_statistic": 0.0,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_EMP_PHONE": {
+            "ks_statistic": 0.0113,
+            "p_value": 0.7868187473147115,
+            "drift_detected": false
+        },
+        "FLAG_WORK_PHONE": {
+            "ks_statistic": 0.0047,
+            "p_value": 0.9999994557281452,
+            "drift_detected": false
+        },
+        "FLAG_CONT_MOBILE": {
+            "ks_statistic": 0.0005,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_PHONE": {
+            "ks_statistic": 0.0259,
+            "p_value": 0.022711943432922196,
+            "drift_detected": true
+        },
+        "FLAG_EMAIL": {
+            "ks_statistic": 0.1039,
+            "p_value": 9.536603024166748e-32,
+            "drift_detected": true
+        },
+        "CNT_FAM_MEMBERS": {
+            "ks_statistic": 0.01642248224822482,
+            "p_value": 0.32595705182292284,
+            "drift_detected": false
+        },
+        "REGION_RATING_CLIENT": {
+            "ks_statistic": 0.0156,
+            "p_value": 0.3905088066319861,
+            "drift_detected": false
+        },
+        "REGION_RATING_CLIENT_W_CITY": {
+            "ks_statistic": 0.0152,
+            "p_value": 0.4230655223421201,
+            "drift_detected": false
+        },
+        "HOUR_APPR_PROCESS_START": {
+            "ks_statistic": 0.0082,
+            "p_value": 0.9780302975699033,
+            "drift_detected": false
+        },
+        "REG_REGION_NOT_LIVE_REGION": {
+            "ks_statistic": 0.0058,
+            "p_value": 0.9998679165831932,
+            "drift_detected": false
+        },
+        "REG_REGION_NOT_WORK_REGION": {
+            "ks_statistic": 0.0145,
+            "p_value": 0.48357134323238,
+            "drift_detected": false
+        },
+        "LIVE_REGION_NOT_WORK_REGION": {
+            "ks_statistic": 0.0099,
+            "p_value": 0.8984591170394083,
+            "drift_detected": false
+        },
+        "REG_CITY_NOT_LIVE_CITY": {
+            "ks_statistic": 0.0048,
+            "p_value": 0.9999989435617765,
+            "drift_detected": false
+        },
+        "REG_CITY_NOT_WORK_CITY": {
+            "ks_statistic": 0.0139,
+            "p_value": 0.538525430282636,
+            "drift_detected": false
+        },
+        "LIVE_CITY_NOT_WORK_CITY": {
+            "ks_statistic": 0.0098,
+            "p_value": 0.905034459865741,
+            "drift_detected": false
+        },
+        "EXT_SOURCE_1": {
+            "ks_statistic": 0.023327286313881136,
+            "p_value": 0.2946255536311136,
+            "drift_detected": false
+        },
+        "EXT_SOURCE_2": {
+            "ks_statistic": 0.027470114251352977,
+            "p_value": 0.012800250622443329,
+            "drift_detected": true
+        },
+        "EXT_SOURCE_3": {
+            "ks_statistic": 0.04059855125326694,
+            "p_value": 0.00024297326625336276,
+            "drift_detected": true
+        },
+        "APARTMENTS_AVG": {
+            "ks_statistic": 0.021828048064609883,
+            "p_value": 0.39993000061486955,
+            "drift_detected": false
+        },
+        "BASEMENTAREA_AVG": {
+            "ks_statistic": 0.028658768023965293,
+            "p_value": 0.19266489649518448,
+            "drift_detected": false
+        },
+        "YEARS_BEGINEXPLUATATION_AVG": {
+            "ks_statistic": 0.01107992763859183,
+            "p_value": 0.9820225182844052,
+            "drift_detected": false
+        },
+        "ELEVATORS_AVG": {
+            "ks_statistic": 0.02326262270548656,
+            "p_value": 0.35396306848723025,
+            "drift_detected": false
+        },
+        "ENTRANCES_AVG": {
+            "ks_statistic": 0.017664575088116398,
+            "p_value": 0.6638468603825768,
+            "drift_detected": false
+        },
+        "FLOORSMAX_AVG": {
+            "ks_statistic": 0.013934514389796574,
+            "p_value": 0.8911512246537909,
+            "drift_detected": false
+        },
+        "LANDAREA_AVG": {
+            "ks_statistic": 0.01629180792299427,
+            "p_value": 0.8530625435250996,
+            "drift_detected": false
+        },
+        "LIVINGAREA_AVG": {
+            "ks_statistic": 0.021368131088552733,
+            "p_value": 0.4193898619186732,
+            "drift_detected": false
+        },
+        "NONLIVINGAREA_AVG": {
+            "ks_statistic": 0.017256347717972506,
+            "p_value": 0.7486336985525516,
+            "drift_detected": false
+        },
+        "APARTMENTS_MODE": {
+            "ks_statistic": 0.016116798273609834,
+            "p_value": 0.7731145541215754,
+            "drift_detected": false
+        },
+        "BASEMENTAREA_MODE": {
+            "ks_statistic": 0.030311234093767018,
+            "p_value": 0.14626160937941532,
+            "drift_detected": false
+        },
+        "YEARS_BEGINEXPLUATATION_MODE": {
+            "ks_statistic": 0.0138723235034311,
+            "p_value": 0.8883484468574594,
+            "drift_detected": false
+        },
+        "ELEVATORS_MODE": {
+            "ks_statistic": 0.018597127742154464,
+            "p_value": 0.6376929501076191,
+            "drift_detected": false
+        },
+        "ENTRANCES_MODE": {
+            "ks_statistic": 0.01792861336218621,
+            "p_value": 0.645617704108831,
+            "drift_detected": false
+        },
+        "FLOORSMAX_MODE": {
+            "ks_statistic": 0.013187384652118495,
+            "p_value": 0.9248511343310586,
+            "drift_detected": false
+        },
+        "LANDAREA_MODE": {
+            "ks_statistic": 0.015354293854923986,
+            "p_value": 0.8971270091063283,
+            "drift_detected": false
+        },
+        "LIVINGAREA_MODE": {
+            "ks_statistic": 0.0201240993114184,
+            "p_value": 0.49607059994743263,
+            "drift_detected": false
+        },
+        "NONLIVINGAREA_MODE": {
+            "ks_statistic": 0.015313278133690832,
+            "p_value": 0.862098549757147,
+            "drift_detected": false
+        },
+        "APARTMENTS_MEDI": {
+            "ks_statistic": 0.018243805047270998,
+            "p_value": 0.6292907473295889,
+            "drift_detected": false
+        },
+        "BASEMENTAREA_MEDI": {
+            "ks_statistic": 0.02834246860473184,
+            "p_value": 0.20273292872972504,
+            "drift_detected": false
+        },
+        "YEARS_BEGINEXPLUATATION_MEDI": {
+            "ks_statistic": 0.010706586984617945,
+            "p_value": 0.9875340380374344,
+            "drift_detected": false
+        },
+        "ELEVATORS_MEDI": {
+            "ks_statistic": 0.020153040218534573,
+            "p_value": 0.5351738429768833,
+            "drift_detected": false
+        },
+        "ENTRANCES_MEDI": {
+            "ks_statistic": 0.015563350212011893,
+            "p_value": 0.8039377661322172,
+            "drift_detected": false
+        },
+        "FLOORSMAX_MEDI": {
+            "ks_statistic": 0.013519001299227484,
+            "p_value": 0.910684813362113,
+            "drift_detected": false
+        },
+        "LANDAREA_MEDI": {
+            "ks_statistic": 0.016211180760382027,
+            "p_value": 0.857120477021073,
+            "drift_detected": false
+        },
+        "LIVINGAREA_MEDI": {
+            "ks_statistic": 0.021441248915794773,
+            "p_value": 0.4150996534727871,
+            "drift_detected": false
+        },
+        "NONLIVINGAREA_MEDI": {
+            "ks_statistic": 0.015184639146783972,
+            "p_value": 0.8687095568771614,
+            "drift_detected": false
+        },
+        "TOTALAREA_MODE": {
+            "ks_statistic": 0.017167060919063594,
+            "p_value": 0.6752476834854634,
+            "drift_detected": false
+        },
+        "OBS_30_CNT_SOCIAL_CIRCLE": {
+            "ks_statistic": 0.01003616377315526,
+            "p_value": 0.8862101639534246,
+            "drift_detected": false
+        },
+        "DEF_30_CNT_SOCIAL_CIRCLE": {
+            "ks_statistic": 0.006343295897528187,
+            "p_value": 0.9991840942186545,
+            "drift_detected": false
+        },
+        "OBS_60_CNT_SOCIAL_CIRCLE": {
+            "ks_statistic": 0.009029138446468292,
+            "p_value": 0.9459237783967767,
+            "drift_detected": false
+        },
+        "DEF_60_CNT_SOCIAL_CIRCLE": {
+            "ks_statistic": 0.003151411076170384,
+            "p_value": 0.9999999999999966,
+            "drift_detected": false
+        },
+        "DAYS_LAST_PHONE_CHANGE": {
+            "ks_statistic": 0.0738,
+            "p_value": 3.244397095675836e-16,
+            "drift_detected": true
+        },
+        "FLAG_DOCUMENT_2": {
+            "ks_statistic": 0.0001,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_3": {
+            "ks_statistic": 0.0719,
+            "p_value": 2.061763145806726e-15,
+            "drift_detected": true
+        },
+        "FLAG_DOCUMENT_4": {
+            "ks_statistic": 0.0002,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_5": {
+            "ks_statistic": 0.0014,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_6": {
+            "ks_statistic": 0.0061,
+            "p_value": 0.9996420339767675,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_7": {
+            "ks_statistic": 0.0002,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_8": {
+            "ks_statistic": 0.0064,
+            "p_value": 0.9991574989158771,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_9": {
+            "ks_statistic": 0.0004,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_10": {
+            "ks_statistic": 0.0,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_11": {
+            "ks_statistic": 0.0032,
+            "p_value": 0.9999999999999986,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_12": {
+            "ks_statistic": 0.0001,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_13": {
+            "ks_statistic": 0.0043,
+            "p_value": 0.9999999764533415,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_14": {
+            "ks_statistic": 0.0027,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_15": {
+            "ks_statistic": 0.0018,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_16": {
+            "ks_statistic": 0.0107,
+            "p_value": 0.8385972127228468,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_17": {
+            "ks_statistic": 0.0002,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_18": {
+            "ks_statistic": 0.0072,
+            "p_value": 0.9950746943853228,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_19": {
+            "ks_statistic": 0.0008,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_20": {
+            "ks_statistic": 0.0004,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "FLAG_DOCUMENT_21": {
+            "ks_statistic": 0.0006,
+            "p_value": 1.0,
+            "drift_detected": false
+        },
+        "AMT_REQ_CREDIT_BUREAU_HOUR": {
+            "ks_statistic": 0.00482774085649867,
+            "p_value": 0.9999998014690946,
+            "drift_detected": false
+        },
+        "AMT_REQ_CREDIT_BUREAU_DAY": {
+            "ks_statistic": 0.004482016979100568,
+            "p_value": 0.9999999868189099,
+            "drift_detected": false
+        },
+        "AMT_REQ_CREDIT_BUREAU_WEEK": {
+            "ks_statistic": 0.030334046632194304,
+            "p_value": 0.00930282494777231,
+            "drift_detected": true
+        },
+        "AMT_REQ_CREDIT_BUREAU_MON": {
+            "ks_statistic": 0.16027852302413964,
+            "p_value": 1.473710620043545e-65,
+            "drift_detected": true
+        },
+        "AMT_REQ_CREDIT_BUREAU_QRT": {
+            "ks_statistic": 0.2646496636582106,
+            "p_value": 2.3960581771735953e-179,
+            "drift_detected": true
+        },
+        "AMT_REQ_CREDIT_BUREAU_YEAR": {
+            "ks_statistic": 0.049933117684186366,
+            "p_value": 9.808877833063875e-07,
+            "drift_detected": true
+        },
+        "PAYMENT_RATE": {
+            "ks_statistic": 0.3165951776286294,
+            "p_value": 6.727787503405594e-296,
+            "drift_detected": true
+        },
+        "INCOME_CREDIT_PERC": {
+            "ks_statistic": 0.1391,
+            "p_value": 1.2087410100712152e-56,
+            "drift_detected": true
+        },
+        "INCOME_PER_PERSON": {
+            "ks_statistic": 0.04894031403140314,
+            "p_value": 2.258615501779273e-07,
+            "drift_detected": true
+        },
+        "ANNUITY_INCOME_PERC": {
+            "ks_statistic": 0.01734427995531192,
+            "p_value": 0.2646913804646006,
+            "drift_detected": false
+        },
+        "EMPLOYMENT_AGE_PERC": {
+            "ks_statistic": 0.03870553051571824,
+            "p_value": 0.0005597137242398041,
+            "drift_detected": true
+        }
+    }
+}
